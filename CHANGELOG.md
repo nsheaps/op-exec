@@ -1,5 +1,28 @@
 # Changelog
 
+## [0.1.62](https://github.com/nsheaps/op-exec/compare/v0.1.61...v0.1.62) (2026-12-22)
+
+### Maintenance
+
+* **deps:** update all patch updates ([#67](https://github.com/nsheaps/op-exec/issues/67)) ([842a399](https://github.com/nsheaps/op-exec/commit/842a399bd19d4c4af71a2d0cd98d8ada4296095e))
+* **deps:** update dependency conventional-commits-parser to ^7.1.4 ([#70](https://github.com/nsheaps/op-exec/issues/70)) ([3097477](https://github.com/nsheaps/op-exec/commit/3097477d0ba7969fba6275e024444f3c55dcf1e4))
+* **deps:** update dependency release-it to ^21.1.1 ([#68](https://github.com/nsheaps/op-exec/issues/68)) ([98fc533](https://github.com/nsheaps/op-exec/commit/98fc53374436eeb692f36734106c2e33ac6c1320))
+* **deps:** update dependency release-it to ^21.1.2 ([#69](https://github.com/nsheaps/op-exec/issues/69)) ([15b560e](https://github.com/nsheaps/op-exec/commit/15b560ecb18e074ad3a5b8d0174271e13b4157fe))
+* **deps:** update nsheaps/agents digest to 0c3b517 ([f05c855](https://github.com/nsheaps/op-exec/commit/f05c8556e55772bdd1b97e7352ce74ebf8dad4cf))
+* **deps:** update nsheaps/agents digest to 12c3c3e ([739f7a7](https://github.com/nsheaps/op-exec/commit/739f7a7b74f1c3cf9ffbd73bf2fad9b694010d56))
+* **deps:** update nsheaps/agents digest to 1e63627 ([d565009](https://github.com/nsheaps/op-exec/commit/d565009e59bc4068bf635da8b29992cc5fe5366a))
+* **deps:** update nsheaps/agents digest to 25001bd ([7f3e981](https://github.com/nsheaps/op-exec/commit/7f3e981440dbc538d700412450ee16ec47e5551f))
+* **deps:** update nsheaps/agents digest to 25b7140 ([d1e9e1f](https://github.com/nsheaps/op-exec/commit/d1e9e1fdbbdde2c27078db70cf9860a0d9bae617))
+* **deps:** update nsheaps/agents digest to 5d7918b ([9f86e0b](https://github.com/nsheaps/op-exec/commit/9f86e0bc3160e6710c6a7f4982bf7bf8cc08c773))
+* **deps:** update nsheaps/agents digest to 8b2f6b1 ([48e4898](https://github.com/nsheaps/op-exec/commit/48e489878151cf4ac9d25069279f1061c3323b20))
+* **deps:** update nsheaps/agents digest to 8cc74dc ([b52c046](https://github.com/nsheaps/op-exec/commit/b52c046f27526d9f55087d3ba702f0badfdebeaa))
+* **deps:** update nsheaps/agents digest to 90c858e ([dd553ae](https://github.com/nsheaps/op-exec/commit/dd553ae3cf961f34e6f0fd95d5319644f9275f1d))
+* **deps:** update nsheaps/agents digest to bc9b2a8 ([f64dbec](https://github.com/nsheaps/op-exec/commit/f64dbec631b6a985d2c4daf1f56600d14d252644))
+* **deps:** update nsheaps/agents digest to c3a42cd ([da98c45](https://github.com/nsheaps/op-exec/commit/da98c452dc632485e0ab71046dcb712c2d177b58))
+* **deps:** update nsheaps/agents digest to dddb911 ([59a55f6](https://github.com/nsheaps/op-exec/commit/59a55f6ff3fe06d08882db9574e557083dc3cda2))
+* **deps:** update nsheaps/agents digest to dddb911 ([84b473f](https://github.com/nsheaps/op-exec/commit/84b473f386cf2e44171fc3ca23c758ab14c14f9d))
+* **deps:** update yarn to v4.19.0 ([#71](https://github.com/nsheaps/op-exec/issues/71)) ([f029c36](https://github.com/nsheaps/op-exec/commit/f029c366a2153e6cf4a62a299ca5d7ecc2d4f3b6))
+
 ## [0.1.61](https://github.com/nsheaps/op-exec/compare/v0.1.60...v0.1.61) (2026-11-04)
 
 ### Maintenance
