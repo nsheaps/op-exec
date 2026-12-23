@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.63](https://github.com/nsheaps/op-exec/compare/v0.1.62...v0.1.63) (2026-12-23)
+
+### Maintenance
+
+* **deps:** update dependency release-it to ^21.1.3 ([#72](https://github.com/nsheaps/op-exec/issues/72)) ([e1a9ea9](https://github.com/nsheaps/op-exec/commit/e1a9ea9497f10ffcbca32bc9de4d537d7abcea8a))
+
 ## [0.1.62](https://github.com/nsheaps/op-exec/compare/v0.1.61...v0.1.62) (2026-12-22)
 
 ### Maintenance
