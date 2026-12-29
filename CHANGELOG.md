@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.65](https://github.com/nsheaps/op-exec/compare/v0.1.64...v0.1.65) (2026-12-29)
+
+### Maintenance
+
+* **deps:** update nsheaps/agents digest to 714c8ab ([44818b9](https://github.com/nsheaps/op-exec/commit/44818b92b0c67f879c51a58125f8563db4d4971b))
+
 ## [0.1.64](https://github.com/nsheaps/op-exec/compare/v0.1.63...v0.1.64) (2026-12-24)
 
 ### Maintenance
